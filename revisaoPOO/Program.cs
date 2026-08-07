@@ -15,13 +15,15 @@
             Console.WriteLine($"Você precisará digitar {QuantValores} para a realização dos cálculos:");
             for (int i = 0; i < QuantValores; i++) {
                 Console.Write($"Digite o {i+1}º valor: ");
-                valores[1] = int.Parse(Console.ReadLine());
+                valores[i] = int.Parse(Console.ReadLine());
             }
             return valores;
         }
 
         static void Main(string[] args)
         {
+            int[] produto;;
+            int[] divisiveis;
             int[] valores = LerValores();
             
         }
